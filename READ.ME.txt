@@ -1,0 +1,86 @@
+# Database Query Performance Analysis
+
+##  Project Overview
+
+This project focuses on analyzing database query logs to identify slow-performing SQL queries and improve overall database performance. The analysis helps detect inefficient queries, understand execution patterns, and suggest optimization techniques for faster query execution.
+
+---
+
+##  Objective
+
+- Analyze database query logs.
+- Identify slow-running SQL queries.
+- Improve query performance using SQL optimization techniques.
+- Generate meaningful insights from query execution data.
+
+---
+
+##  Tools & Technologies
+
+- SQL
+- MySQL
+- Git & GitHub
+
+---
+
+##  Project Files
+
+- `Network_packet.sql` – SQL queries used for analysis and optimization.
+- `Project_Report.pdf` – Detailed project report and findings.
+- `README.md` – Project documentation.
+
+---
+
+##  SQL Concepts Used
+
+- SELECT
+- WHERE
+- ORDER BY
+- GROUP BY
+- HAVING
+- Aggregate Functions
+- INNER JOIN
+- LEFT JOIN
+- Subqueries
+- CASE Statements
+- Performance Analysis
+
+---
+
+## Project Workflow
+
+1. Loaded the database query log data.
+2. Executed SQL queries to analyze query performance.
+3. Identified slow-performing queries.
+4. Applied SQL optimization techniques.
+5. Generated insights to improve database efficiency.
+
+---
+
+## Key Outcomes
+
+- Identified slow SQL queries affecting database performance.
+- Analyzed query execution behavior.
+- Improved understanding of SQL query optimization.
+- Demonstrated practical SQL analysis for real-world scenarios.
+
+---
+
+## Skills Demonstrated
+
+- SQL Query Writing
+- Database Analysis
+- Query Performance Optimization
+- Data Analysis
+- Problem Solving
+- GitHub Project Documentation
+
+---
+
+## Author
+
+**Janani Nagaraj**
+
+Aspiring Data Analyst skilled in SQL, Python, Power BI, Excel, Pandas, NumPy, and Data Visualization.
+
+---
